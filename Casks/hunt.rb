@@ -1,6 +1,6 @@
 cask "hunt" do
-  version "1.9.31"
-  sha256 "50fae5150c7819ff27434ee7b372d674e07682d7a2ec557754b8ba85b55bc6e8"
+  version "1.9.32"
+  sha256 "8e9f3d6de825afe2f67fd3cc80afb60dbe75ca3b797de63b06fd28b37cef538a"
 
   url "https://github.com/Osama-Yusuf/hunt/releases/download/v#{version}/Hunt-#{version}-arm64.dmg"
   name "Hunt"
